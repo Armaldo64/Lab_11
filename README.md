@@ -4,9 +4,9 @@
 
 ## Identificación (completa antes del primer ejercicio)
 
-- **Nombre y apellido:**
+- **Nombre y apellido:** Armando Carías
 - **Fecha:**
-- **URL del repositorio:**
+- **URL del repositorio:** 
 
 ## Objetivos
 
